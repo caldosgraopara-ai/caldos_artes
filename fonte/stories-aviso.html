@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:'Nunito';
+ background:radial-gradient(ellipse at 50% 40%,#f3ede8 0%,#e9e0d9 70%,#ddd2ca 100%)}
+.top{position:absolute;top:0;left:0;right:0;height:250px;background:#045648}
+.top:after{content:"";position:absolute;bottom:-38px;left:0;right:0;height:80px;background:#045648;border-radius:0 0 50% 50%/0 0 100% 100%}
+.brand{position:absolute;top:92px;left:0;right:0;text-align:center;color:#f3ede8;font-family:'Baloo 2';font-weight:800;font-size:62px;letter-spacing:1px;z-index:2}
+.brand small{display:block;font-family:'Nunito';font-weight:800;font-size:22px;letter-spacing:10px;margin-top:-6px;opacity:.85}
+.tag{position:absolute;top:330px;left:50%;transform:translateX(-50%) rotate(-2deg);background:#a5121f;color:#fff;font-weight:900;font-size:40px;letter-spacing:3px;padding:14px 38px;border-radius:14px;white-space:nowrap}
+h1{position:absolute;top:430px;left:40px;right:40px;text-align:center;font-family:'Baloo 2';font-weight:800;font-size:92px;line-height:1.02;color:#2c2a28}
+h1 em{font-style:normal;color:#a5121f}
+.peca{position:absolute;top:660px;left:0;right:0;text-align:center;font-family:'Baloo 2';font-weight:800;font-size:76px;color:#045648}
+#bag{position:absolute;top:790px;left:50%;transform:translateX(-50%) rotate(-3deg);width:420px;filter:drop-shadow(0 26px 24px rgba(60,35,20,.3))}
+.info{position:absolute;top:1340px;left:70px;right:70px;background:#fff;border-radius:34px;padding:34px 40px;box-shadow:0 14px 34px rgba(60,35,20,.14)}
+.row{display:flex;align-items:center;gap:22px;font-size:38px;font-weight:800;color:#2c2a28;line-height:1.25}
+.row+.row{margin-top:22px;padding-top:22px;border-top:2px dashed #e2d8cf}
+.ic{flex:none;width:70px;height:70px;border-radius:50%;background:#045648;color:#fff;display:grid;place-items:center;font-size:34px}
+.row span b{color:#045648}
+.row small{display:block;font-size:30px;font-weight:700;color:#6b615a}
+.foot{position:absolute;top:1655px;left:0;right:0;text-align:center;font-size:30px;font-weight:800;color:#6b615a;letter-spacing:1px}
+</style></head><body>
+<div class="top"></div>
+<div class="brand">Caldos<small>GRÃO-PARÁ</small></div>
+<div class="tag">⚠ AVISO</div>
+<h1>Amanhã, <em>sábado</em>,<br>estaremos fechados</h1>
+<div class="peca">Peça o seu hoje! 🍲</div>
+<img id="bag" src="sacola.png">
+<div class="info">
+ <div class="row"><div class="ic">🛵</div><span><b>iFood e 99</b> até 23h<small>hoje, a partir das 19h</small></span></div>
+ <div class="row"><div class="ic">💬</div><span><b>WhatsApp</b> até 22h30<small>(91) 98117-6863</small></span></div>
+</div>
+<div class="foot">Voltamos na segunda, às 19h</div>
+</body></html>
