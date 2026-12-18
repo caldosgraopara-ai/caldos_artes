@@ -8,8 +8,12 @@ Renderizar com: `node fonte/shot.js "modelo/modelo.html?formato=...&conteudo=...
 (rodar de dentro de `fonte/`).
 
 ## Marca
-- Cores: verde #045648, creme #f4eee7, kraft #c9a77c, vermelho de destaque #a5121f, texto #2c2a28.
-- Fontes: Baloo 2 (títulos, 800), Nunito (texto), Montserrat 700 (GRÃO-PARÁ).
+- Fundo (pedido do dono, baseado no post "Sabor que abraça"): degradê amarelo-dourado no canto superior esquerdo
+  clareando para off-white, com uma tigela com vapor grande em dourado bem claro como marca d'água; rodapé com seta fina,
+  @caldosgraopara e horários. Não trocar esse fundo sem o dono pedir.
+- Cores: verde dos textos #1e4f45, verde do logo #045648, dourado da marca d'água #eed27e, vermelho de destaque #a5121f.
+- Fontes: Cormorant Garamond (títulos em caixa alta e textos, itálico para frases de apoio), Montserrat (rodapé e etiquetas),
+  Baloo 2 800 + Montserrat 700 só no logo.
 - Logo: tigela com vapor + "Caldos" + "GRÃO-PARÁ", em verde (recriado em HTML/SVG no modelo).
 - Mockup da sacola: `fonte/sacola.png`.
 
