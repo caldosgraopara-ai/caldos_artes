@@ -10,7 +10,10 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 </style></head><body><div class="box" id="b"></div>
 <script>
 const k=new URLSearchParams(location.search).get('t');
-document.getElementById('b').innerHTML = k==='1'
- ? '<div class="kick">CALDOS GRÃO-PARÁ</div><div class="big">Sabor que<br>abraça</div><div class="line"></div>'
- : '<div class="it">Cremoso, temperado<br>no ponto e<br>feito na hora.</div>';
+const T={
+ '1':'<div class="kick">CALDOS GRÃO-PARÁ</div><div class="big">Sabor que<br>abraça</div><div class="line"></div>',
+ '2':'<div class="it">Cremoso, temperado<br>no ponto e<br>feito na hora.</div>',
+ '3':'<div class="kick">CALDOS GRÃO-PARÁ</div><div class="big">Quentinho<br>de verdade</div><div class="line"></div>',
+ '4':'<div class="it">Couve, calabresa<br>e aquele caldo<br>que abraça.</div>'};
+document.getElementById('b').innerHTML=T[k]||T['2'];
 </script></body></html>
