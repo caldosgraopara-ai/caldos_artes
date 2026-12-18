@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.box{position:absolute;left:70px;right:70px;top:300px;text-align:center;color:#f8f0e1;text-shadow:0 3px 18px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.6)}
+.kick{font-family:Montserrat;font-weight:600;font-size:30px;letter-spacing:12px;opacity:.9;margin-bottom:26px}
+.big{font-family:'Cormorant Garamond';font-weight:700;font-size:132px;line-height:.95;text-transform:uppercase}
+.it{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:84px;line-height:1.08}
+.line{width:200px;height:2px;background:#f0d98c;margin:30px auto 0}
+</style></head><body><div class="box" id="b"></div>
+<script>
+const k=new URLSearchParams(location.search).get('t');
+document.getElementById('b').innerHTML = k==='1'
+ ? '<div class="kick">CALDOS GRÃO-PARÁ</div><div class="big">Sabor que<br>abraça</div><div class="line"></div>'
+ : '<div class="it">Cremoso, temperado<br>no ponto e<br>feito na hora.</div>';
+</script></body></html>
