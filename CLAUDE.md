@@ -14,7 +14,7 @@ Renderizar com: `node fonte/shot.js "modelo/modelo.html?formato=...&conteudo=...
 - Cores: verde dos textos #1e4f45, verde do logo #045648, dourado da marca d'água #eed27e, vermelho de destaque #a5121f.
 - Fontes: Cormorant Garamond (títulos em caixa alta e textos, itálico para frases de apoio), Montserrat (rodapé e etiquetas),
   Baloo 2 800 + Montserrat 700 só no logo.
-- Logo: tigela com vapor + "Caldos" + "GRÃO-PARÁ", em verde (recriado em HTML/SVG no modelo).
+- Logo oficial: `fonte/logo.png` (verde #045648, fundo transparente, extraído do arquivo enviado pelo dono). Usar sempre esse.
 - Mockup da sacola: `fonte/sacola.png`.
 
 ## Funcionamento
