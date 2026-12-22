@@ -15,7 +15,14 @@ Renderizar com: `node fonte/shot.js "modelo/modelo.html?formato=...&conteudo=...
 - Fontes: Cormorant Garamond (títulos em caixa alta e textos, itálico para frases de apoio), Montserrat (rodapé e etiquetas),
   Baloo 2 800 + Montserrat 700 só no logo.
 - Logo oficial: `fonte/logo.png` (verde #045648, fundo transparente, extraído do arquivo enviado pelo dono). Usar sempre esse.
+- Logo para fundo escuro: `fonte/logo-escuro.png` ("Caldos" branco, "GRÃO-PARÁ" dourado #f9be4e, fundo preto).
 - Mockup da sacola: `fonte/sacola.png`.
+
+## Vídeos (Reels)
+- Textos dos vídeos usam a fonte da logo (pedido do dono): `fonte/video/texto-logo.html` (gerar PNG com `node video/png.js "video/texto-logo.html?t=<chave>" <saida.png>`).
+  Títulos e frases em Baloo 2 800/700 inclinada (skewX -9deg), em branco com destaque dourado #f9be4e; etiquetas em Montserrat 700 espaçada, dourado.
+- Final padrão: escurecer aos poucos até o preto e então aparecer `fonte/logo-escuro.png` sobre fundo preto.
+- Câmera lenta só com interpolação de movimento (minterpolate), nunca repetindo quadros; sem zoom em imagem parada (fica travado).
 
 ## Funcionamento
 - Segunda a sábado, 19h às 23h no iFood e na 99.

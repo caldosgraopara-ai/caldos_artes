@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Textos de vídeo na fonte da logo: Baloo 2 800 inclinada (branco) + Montserrat 700 espaçada (dourado #f9be4e) -->
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.box{position:absolute;left:60px;right:60px;top:300px;text-align:center;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.5),0 1px 3px rgba(0,0,0,.55)}
+.kick{font-family:Montserrat;font-weight:700;font-size:32px;letter-spacing:13px;color:#f9be4e;margin-bottom:10px}
+.big{font-family:'Baloo 2';font-weight:800;font-size:150px;line-height:.92;transform:skewX(-9deg)}
+.big b{color:#f9be4e;font-weight:800}
+.frase{font-family:'Baloo 2';font-weight:700;font-size:78px;line-height:1.02;transform:skewX(-9deg)}
+.frase b{color:#f9be4e;font-weight:800}
+</style></head><body><div class="box" id="b"></div>
+<script>
+const k=new URLSearchParams(location.search).get('t');
+const T={
+ 'camarao-titulo':'<div class="kick">CALDOS GRÃO-PARÁ</div><div class="big">Caldo de<br><b>Camarão</b></div>',
+ 'camarao-frase':'<div class="frase">Cremoso, cheio<br>de <b>camarão</b> e<br>finalizado na hora.</div>'};
+document.getElementById('b').innerHTML=T[k]||'';
+</script></body></html>
